@@ -1,4 +1,4 @@
-# Hi, I'm Bohdan 👋
+# Hi, I'm ra1zxx 👋
 
 ### Aspiring IT Support & Cyber Security Professional
 
